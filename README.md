@@ -1,23 +1,12 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003664,100:00A1E9&height=180&section=header&text=Hello%20World&fontSize=50&fontColor=ffffff&desc=I'm%20huanglune%20@%20SUSTech&descAlign=50&descAlignY=65" width="100%"/>
-</div>
-
-<div align="center">
+<div align="left">
+  <h1>Hi, I'm huanglune 👋</h1>
   
-  ### 🎓 Graduate Student @ Southern University of Science and Technology
-  
-  ---
-  
-  <br/>
-
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=003664&center=true&vCenter=true&width=500&lines=Computer+Science+Major;Researching+Distributed+Systems;C%2B%2B+%26+Python+Developer;Always+Learning..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=00599C&width=600&lines=Graduate+Student+@+SUSTech;Focusing+on+Systems;C%2B%2B+%2F+Python+%2F+Linux" alt="Typing SVG" />
   </a>
-
-  <br/>
-  <br/>
-
 </div>
+
+<br/>
 
 ### 👨‍💻 About Me
 
